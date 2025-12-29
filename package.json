@@ -1,0 +1,29 @@
+{
+  "name": "hs",
+  "version": "1.0.0",
+  "description": "A cross-platform CLI tool for managing and switching Hosts configurations",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cerebralatlas/hs"
+  },
+  "bin": {
+    "hs": "src/cli.ts"
+  },
+  "keywords": ["hosts", "cli", "dns", "development", "cross-platform"],
+  "author": "Your Name",
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "cac": "^6.7.14"
+  }
+}

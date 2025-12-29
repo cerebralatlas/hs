@@ -1,0 +1,9 @@
+{
+  "presets": [
+    {
+      "name": "dev",
+      "description": "Development",
+      "content": "127.0.0.1 localhost\n"
+    }
+  ]
+}
